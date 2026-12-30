@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://billettschalter.ch/sitemap.xml
