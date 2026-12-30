@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Stilisierte Bahnbillette">
+<rect width="48" height="48" rx="6" fill="#b6312c"/>
+<g fill="none" stroke="#fff4e3" stroke-width="2" stroke-linejoin="round">
+<path d="M20 8h18v26H20z"/><path fill="#b6312c" d="M9 16h19v24H9z"/>
+<path d="M13 30h11m-11 4h8M24 24h10m-8 4h8" stroke-width="1.3"/>
+</g>
+<g fill="#fff4e3" font-family="Arial,sans-serif" font-size="10" font-weight="700"><text x="15" y="27">2</text><text x="29" y="20">1</text></g>
+</svg>
