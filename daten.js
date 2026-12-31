@@ -310,9 +310,9 @@ window.STATIONS=[
       ]
     },
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2001",
       "third": {
-        "start": "Spätestens 2014 belegt",
+        "start": "spätestens 2001 belegt",
         "end": "Nicht belegt",
         "operator": "Post / SBB-Bahnagentur"
       },
@@ -323,7 +323,8 @@ window.STATIONS=[
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
       "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
-      "https://www.ig-toesstallinie.ch/wp-content/uploads/2018/03/zugnummer36.pdf#page=1"
+      "https://www.ig-toesstallinie.ch/wp-content/uploads/2018/03/zugnummer36.pdf#page=1",
+      "https://www.ig-toesstallinie.ch/wp-content/uploads/2018/03/zugnummer13.pdf#page=9"
     ]
   },
   {
@@ -774,11 +775,11 @@ window.STATIONS=[
       ]
     },
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2008",
       "third": {
-        "start": "Spätestens 2016 belegt",
+        "start": "spätestens 2008 belegt",
         "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "operator": "Avec"
       },
       "close": "Nicht belegt",
       "self": "Nicht belegt",
@@ -786,7 +787,9 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2008/1926/RRB-2008-1926.pdf#page=5",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2025/59/RRB-2025-0059.pdf#page=5"
     ]
   },
   {
@@ -1095,10 +1098,10 @@ window.STATIONS=[
     "row": 22,
     "name": "St-Imier",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2020-12-31",
+      "year": 2020,
+      "precision": "date",
+      "label": "31.12.2020"
     },
     "signal": {
       "date": null,
@@ -1112,12 +1115,12 @@ window.STATIONS=[
     "sales": {
       "own": "Nicht belegt",
       "third": {
-        "start": "Spätestens 2016 belegt",
-        "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "start": "spätestens 2016",
+        "end": "31.12.2020",
+        "operator": "Avec / Valora"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "31.12.2020",
+      "self": "01.01.2021 (abgeleitet)",
       "active": false
     },
     "signalResearch": {
@@ -1133,7 +1136,9 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.saint-imier.ch/wp-content/uploads/2024/04/V2pv22102020.pdf#page=3",
+      "https://www.saint-imier.ch/wp-content/uploads/2024/04/pv03092020.pdf#page=22"
     ]
   },
   {
@@ -1674,10 +1679,10 @@ window.STATIONS=[
     "row": 31,
     "name": "Sirnach",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2020-12-31",
+      "year": 2020,
+      "precision": "date",
+      "label": "31.12.2020"
     },
     "signal": {
       "date": null,
@@ -1722,19 +1727,21 @@ window.STATIONS=[
       ]
     },
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2016",
       "third": {
-        "start": "Spätestens 2016 belegt",
-        "end": "Nicht belegt",
+        "start": "spätestens 2016",
+        "end": "31.12.2020",
         "operator": "Post"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "31.12.2020",
+      "self": "01.01.2021 (abgeleitet)",
       "active": false
     },
     "closureSources": [
       "https://www.sirnach.ch/public/upload/assets/8071/Sirnachaktuell%2008.2017.pdf?fp=1503930301752#page=1",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.historik-eschlikon.ch/files/EN_74.pdf#page=11",
+      "https://www.sirnach.ch/public/upload/assets/7041/Sirnachaktuell%2010.2016.pdf#page=1"
     ]
   },
   {
@@ -1788,10 +1795,10 @@ window.STATIONS=[
     "row": 33,
     "name": "Seuzach",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2020-12-31",
+      "year": 2020,
+      "precision": "date",
+      "label": "31.12.2020"
     },
     "signal": {
       "date": null,
@@ -1827,19 +1834,21 @@ window.STATIONS=[
       ]
     },
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2008",
       "third": {
-        "start": "Spätestens 2016 belegt",
-        "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "start": "spätestens 2008",
+        "end": "31.12.2020",
+        "operator": "Avec"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "31.12.2020",
+      "self": "01.01.2021 (abgeleitet)",
       "active": false
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.seuzach.ch/_docn/2875877/Seuzi_Zytig_12_01_20_web.pdf#page=5",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2008/1926/RRB-2008-1926.pdf#page=5"
     ]
   },
   {
@@ -2413,10 +2422,10 @@ window.STATIONS=[
     "row": 44,
     "name": "Reiden",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2020-05-31",
+      "year": 2020,
+      "precision": "date",
+      "label": "31.05.2020 (abgeleitet)"
     },
     "signal": {
       "date": null,
@@ -2430,12 +2439,12 @@ window.STATIONS=[
     "sales": {
       "own": "Nicht belegt",
       "third": {
-        "start": "Spätestens 2016 belegt",
-        "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "start": "spätestens 2016",
+        "end": "31.05.2020 (abgeleitet)",
+        "operator": "Migrolino"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "31.05.2020 (abgeleitet)",
+      "self": "01.06.2020",
       "active": false
     },
     "signalResearch": {
@@ -2455,7 +2464,8 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://de.readkong.com/page/reiden-gewerbeverein-reiden-gemeinde-magazin-7520989"
     ]
   },
   {
@@ -2516,9 +2526,9 @@ window.STATIONS=[
     "name": "Räterschen",
     "closure": {
       "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "year": 2017,
+      "precision": "month",
+      "label": "August 2017"
     },
     "signal": {
       "date": null,
@@ -2530,14 +2540,14 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "1989",
       "third": {
-        "start": "Spätestens 2016 belegt",
-        "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "start": "1989",
+        "end": "August 2017",
+        "operator": "Post Elsau / Räterschen"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "August 2017",
+      "self": "August 2017",
       "active": false
     },
     "signalResearch": {
@@ -2557,7 +2567,9 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.elsauer-zytig.ch/assets/2000_ez_116.pdf#page=37",
+      "https://www.elsauer-zytig.ch/assets/2018_ez_220.pdf#page=12"
     ]
   },
   {
@@ -2759,10 +2771,10 @@ window.STATIONS=[
     "row": 50,
     "name": "Ossingen",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2020-12-31",
+      "year": 2020,
+      "precision": "date",
+      "label": "31.12.2020"
     },
     "signal": {
       "date": null,
@@ -2774,14 +2786,14 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2008",
       "third": {
-        "start": "Spätestens 2016 belegt",
-        "end": "Nicht belegt",
-        "operator": "Stationshalter"
+        "start": "spätestens 2008",
+        "end": "31.12.2020",
+        "operator": "Stationshalter / Bahnagentur"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "31.12.2020",
+      "self": "01.01.2021",
       "active": false
     },
     "signalResearch": {
@@ -2807,7 +2819,9 @@ window.STATIONS=[
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
       "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
-      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau"
+      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau",
+      "https://www.ossingen.ch/fileadmin/wydeblatt/Wydeblatt_225.pdf#page=17",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2008/1926/RRB-2008-1926.pdf#page=5"
     ]
   },
   {
@@ -2911,11 +2925,11 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2008",
       "third": {
-        "start": "Spätestens 2016 belegt",
+        "start": "spätestens 2008 belegt",
         "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "operator": "Avec / später Migrolino"
       },
       "close": "Nicht belegt",
       "self": "Nicht belegt",
@@ -2938,7 +2952,9 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2008/1926/RRB-2008-1926.pdf#page=5",
+      "https://oberrieden.ch/system/files/oberriedner-brief/web_oberriedner_brief_159-2016_0.pdf#page=14"
     ]
   },
   {
@@ -2994,11 +3010,11 @@ window.STATIONS=[
       ]
     },
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2008",
       "third": {
-        "start": "Spätestens 2016 belegt",
+        "start": "spätestens 2008 belegt",
         "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "operator": "Avec"
       },
       "close": "Nicht belegt",
       "self": "Nicht belegt",
@@ -3006,7 +3022,9 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2008/1926/RRB-2008-1926.pdf#page=5",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2025/59/RRB-2025-0059.pdf#page=5"
     ]
   },
   {
@@ -3128,11 +3146,11 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2008",
       "third": {
-        "start": "Spätestens 2016 belegt",
+        "start": "spätestens 2008 belegt",
         "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "operator": "Post"
       },
       "close": "Nicht belegt",
       "self": "Nicht belegt",
@@ -3155,7 +3173,9 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2008/1926/RRB-2008-1926.pdf#page=5",
+      "https://www.niederhasli.ch/_docn/1364464/082017.pdf#page=16"
     ]
   },
   {
@@ -3858,11 +3878,11 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2008",
       "third": {
-        "start": "Spätestens 2016 belegt",
+        "start": "spätestens 2008 belegt",
         "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "operator": "Avec"
       },
       "close": "Nicht belegt",
       "self": "Nicht belegt",
@@ -3894,7 +3914,9 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2008/1926/RRB-2008-1926.pdf#page=5",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2025/59/RRB-2025-0059.pdf#page=5"
     ]
   },
   {
@@ -3902,10 +3924,10 @@ window.STATIONS=[
     "row": 69,
     "name": "Matzingen",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2017-08-13",
+      "year": 2017,
+      "precision": "date",
+      "label": "13.08.2017 (abgeleitet)"
     },
     "signal": {
       "date": null,
@@ -3919,12 +3941,12 @@ window.STATIONS=[
     "sales": {
       "own": "25.10.2013",
       "third": {
-        "start": "2013",
-        "end": "Nicht belegt",
+        "start": "Oktober 2013",
+        "end": "13.08.2017 (abgeleitet)",
         "operator": "Post"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "13.08.2017 (abgeleitet)",
+      "self": "14.08.2017",
       "active": false
     },
     "signalResearch": {
@@ -3943,7 +3965,8 @@ window.STATIONS=[
       ]
     },
     "closureSources": [
-      "https://grgeko.tg.ch/o/grgeko-portlet/activity/923122/Gesch%C3%A4ftsbericht%2B2013%2B%28inkl.%2BAnhang%2BI%29.pdf#page=57"
+      "https://grgeko.tg.ch/o/grgeko-portlet/activity/923122/Gesch%C3%A4ftsbericht%2B2013%2B%28inkl.%2BAnhang%2BI%29.pdf#page=57",
+      "https://www.matzingen.ch/public/upload/assets/936/Dorfpost_16_2017.pdf?fp=1#page=1"
     ]
   },
   {
@@ -5170,11 +5193,11 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2008",
       "third": {
-        "start": "Spätestens 2016 belegt",
+        "start": "spätestens 2008 belegt",
         "end": "Nicht belegt",
-        "operator": "Drittverkaufsstelle (Betreiber offen)"
+        "operator": "Post"
       },
       "close": "Nicht belegt",
       "self": "Nicht belegt",
@@ -5197,7 +5220,9 @@ window.STATIONS=[
     },
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2008/1926/RRB-2008-1926.pdf#page=5",
+      "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2025/59/RRB-2025-0059.pdf#page=5"
     ]
   },
   {
@@ -5573,10 +5598,10 @@ window.STATIONS=[
     "row": 99,
     "name": "Giubiasco",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2017-12-31",
+      "year": 2017,
+      "precision": "date",
+      "label": "31.12.2017"
     },
     "signal": {
       "date": null,
@@ -5588,14 +5613,14 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2001",
       "third": {
-        "start": "01.01.2001",
-        "end": "Nicht belegt",
-        "operator": "Stationshalter"
+        "start": "2001",
+        "end": "31.12.2017",
+        "operator": "FTIA / inclusione andicap ticino"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "31.12.2017",
+      "self": "01.01.2018 (abgeleitet)",
       "active": false
     },
     "signalResearch": {
@@ -5625,7 +5650,9 @@ window.STATIONS=[
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
       "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
-      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau"
+      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau",
+      "https://www.inclusione-andicap-ticino.ch/titolo-notizia-6/",
+      "https://www.inclusione-andicap-ticino.ch/alla-stazione-bellinzona-compie-un-anno/"
     ]
   },
   {
@@ -5685,9 +5712,9 @@ window.STATIONS=[
       ]
     },
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2013",
       "third": {
-        "start": "Spätestens 2015 belegt",
+        "start": "spätestens 2013 belegt",
         "end": "Nicht belegt",
         "operator": "Avec / Valora"
       },
@@ -5698,7 +5725,9 @@ window.STATIONS=[
     "closureSources": [
       "https://kanton.baselland.ch/landrat-parlament/geschafte/geschaftsliste/geschaefte-des-landrats-sep_okt-16/vorlagen-sep_okt-16-1/2016-300.pdf/%40%40download/file/2016-300.pdf#page=3",
       "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://mebaar.ch/20040401_Artikel_EA_zum_MEB.pdf#page=9",
+      "https://kanton.baselland.ch/landrat-parlament/geschafte/geschaftsliste/2013-januar-februar-001-bis-064/vorlage-1/2013-047.pdf/%40%40download/file/2013-047.pdf#page=64"
     ]
   },
   {
@@ -6043,9 +6072,9 @@ window.STATIONS=[
       ]
     },
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2012",
       "third": {
-        "start": "Spätestens 2016 belegt",
+        "start": "spätestens 2012 belegt",
         "end": "Nicht belegt",
         "operator": "Stationshalter"
       },
@@ -6056,7 +6085,8 @@ window.STATIONS=[
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
       "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
-      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau"
+      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau",
+      "https://sev-online.ch/de/aktuell/kontakt.sev/2012/ausgabe01/2012_01_3_schalterschliessungen.php/"
     ]
   },
   {
@@ -6116,7 +6146,7 @@ window.STATIONS=[
       ]
     },
     "sales": {
-      "own": "Nicht belegt",
+      "own": "spätestens 2006",
       "third": {
         "start": "Spätestens 2006 belegt",
         "end": "31.12.2017",
@@ -6131,7 +6161,8 @@ window.STATIONS=[
       "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
       "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau",
       "https://www.pro-bahn.ch/application/files/8215/6559/6586/InfoForum_2_06__Hauptthema_Das_Angebot_der_SBB_fuer_das_Jahr_2030.pdf#page=13",
-      "https://www.sbb.ch/de/reiseinformationen/bahnhoefe/bahnhof-finden/bahnhof.6014.elgg.html"
+      "https://www.sbb.ch/de/reiseinformationen/bahnhoefe/bahnhof-finden/bahnhof.6014.elgg.html",
+      "https://www.elsauer-zytig.ch/assets/2018_ez_220.pdf#page=12"
     ]
   },
   {
@@ -6421,7 +6452,7 @@ window.STATIONS=[
     "sales": {
       "own": "2001",
       "third": {
-        "start": "Spätestens 2016 belegt",
+        "start": "spätestens 2004 belegt",
         "end": "Nicht belegt",
         "operator": "Post"
       },
@@ -6432,7 +6463,8 @@ window.STATIONS=[
     "closureSources": [
       "https://eisenbahn-amateur.ch/2024/06/",
       "https://www.post.ch/-/media/post/ueber-uns/dokumente/netzentwicklung-2020/filialen-und-servicepunkte-im-kanton-thurgau.pdf?hash=41A81D33C691E0CF6E5BD4B00F103C04&sc_lang=de#page=1",
-      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23"
+      "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
+      "https://mebaar.ch/20040401_Artikel_EA_zum_MEB.pdf#page=9"
     ]
   },
   {
@@ -6738,10 +6770,10 @@ window.STATIONS=[
     "row": 119,
     "name": "Birmensdorf ZH",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2020-12-31",
+      "year": 2020,
+      "precision": "date",
+      "label": "31.12.2020"
     },
     "signal": {
       "date": null,
@@ -6753,14 +6785,14 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "2004",
       "third": {
         "start": "2004",
-        "end": "Nicht belegt",
-        "operator": "Stationshalter"
+        "end": "31.12.2020",
+        "operator": "Skyways / STAR"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "31.12.2020",
+      "self": "01.01.2021 (abgeleitet)",
       "active": false
     },
     "signalResearch": {
@@ -6795,7 +6827,9 @@ window.STATIONS=[
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
       "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
-      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau"
+      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau",
+      "https://abouttravel.ch/reisebranche/feedback-star-ist-deutlich-mehr-als-ein-hybrides-konstrukt/",
+      "https://mebaar.ch/20040401_Artikel_EA_zum_MEB.pdf#page=28"
     ]
   },
   {
@@ -7515,10 +7549,10 @@ window.STATIONS=[
     "row": 134,
     "name": "Airolo",
     "closure": {
-      "date": null,
-      "year": null,
-      "precision": "unknown",
-      "label": "Datum nicht belegt"
+      "date": "2020-12-31",
+      "year": 2020,
+      "precision": "date",
+      "label": "31.12.2020"
     },
     "signal": {
       "date": null,
@@ -7530,14 +7564,14 @@ window.STATIONS=[
     "status": "recorded",
     "source": null,
     "sales": {
-      "own": "Nicht belegt",
+      "own": "2009",
       "third": {
         "start": "2009",
-        "end": "Nicht belegt",
-        "operator": "Stationshalter"
+        "end": "31.12.2020",
+        "operator": "Leventina Turismo / OTR"
       },
-      "close": "Nicht belegt",
-      "self": "Nicht belegt",
+      "close": "31.12.2020",
+      "self": "01.01.2021 (abgeleitet)",
       "active": false
     },
     "signalResearch": {
@@ -7572,7 +7606,9 @@ window.STATIONS=[
     "closureSources": [
       "https://www.watson.ch/schweiz/sbb/371155228-sbb-streicht-jeden-dritten-schalter-drei-kantone-sind-besonders-betroffen",
       "https://reporting.sbb.ch/_file/1137/sbb-zahlen-und-fakten-2023.pdf#page=23",
-      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau"
+      "https://expydoc.com/doc/5350933/nach-fast-25-jahren-verkehrsladen-im-bahnhof-tecknau",
+      "https://m4.ti.ch/fileadmin/POTERI/GC/allegati/interrogazioni/risposte/pdf/r267.08.pdf#page=1",
+      "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FFS-i-biglietti-allInfopoint--1054621.html"
     ]
   },
   {
