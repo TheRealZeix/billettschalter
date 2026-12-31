@@ -18,11 +18,11 @@ function buildStationFiles(root){
  const metadata='<title>'+esc(title)+'</title><meta name="description" content="'+esc(desc)+'"><link rel="canonical" href="'+canonical+'"><meta property="og:type" content="website"><meta property="og:site_name" content="Billettschalter.ch"><meta property="og:locale" content="de_CH"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:url" content="'+canonical+'"><meta property="og:image" content="'+image+'"><meta property="og:image:alt" content="Bahnhof Wassen – historisches Bahnhofsgebäude"><meta name="twitter:card" content="summary_large_image">';
  const structured=JSON.stringify({'@context':'https://schema.org','@type':'CollectionPage',name:title,description:desc,url:canonical,inLanguage:'de-CH',isPartOf:{'@type':'WebSite',name:'Billettschalter.ch',url:origin}});
  const links=letters.map(l=>'<a href="#buchstabe-'+esc(l.toLowerCase())+'">'+esc(l)+'</a>').join('');
- const groupHtml=letters.map(l=>'<section class="card station-letter" id="buchstabe-'+esc(l.toLowerCase())+'"><h2>'+esc(l)+'</h2><table><thead><tr><th scope="col">Bahnhof / Verkaufsstelle</th><th scope="col">Dokumentierte Schliessung</th><th scope="col">Aufhebung Stellwerksbesetzung</th></tr></thead><tbody>'+groups[l].map(s=>{
+ const groupHtml=letters.map(l=>'<section class="card station-letter" id="buchstabe-'+esc(l.toLowerCase())+'"><h2>'+esc(l)+'</h2><table><thead><tr><th scope="col">Bahnhof / Verkaufsstelle</th><th scope="col">Dokumentierte Schliessung</th><th scope="col">Aufhebung Ortsbesetzung</th></tr></thead><tbody>'+groups[l].map(s=>{
  const name=stationName(s),g=G[s.id]||{};
  const place=g.canton||(s.row===124?'Frankreich':'');
  const alias=name!==s.name?s.name:'';
- const date=s.status==='planned'?'Angekündigt: '+s.closure.label:s.closure.precision==='unknown'?'Datum nicht bekannt':s.closure.label;
+ const date=s.status==='planned'?'Angekündigt: '+s.closure.label:s.status==='open'?'In Betrieb':s.closure.label;
  const sub=[place,alias].filter(Boolean).join(' · ');
  return '<tr id="station-'+s.id+'"><td><a href="index.html?station='+encodeURIComponent(s.id)+'#archiv">'+esc(name)+'</a>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</td><td>'+esc(date)+'</td><td>'+(s.signal.precision!=='unknown'?esc(s.signal.label):'–')+'</td></tr>';
  }).join('\n')+'</tbody></table></section>').join('\n');
