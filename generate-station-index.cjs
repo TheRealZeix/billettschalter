@@ -2,12 +2,12 @@
 // Regenerate the crawlable station index and sitemap from the current station data.
 function buildStationFiles(root){
  const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert').strict;
- const win={};for(const f of ['daten.js','geo.js'])vm.runInNewContext(fs.readFileSync(path.join(root,f),'utf8'),{window:win},{filename:f});
+ const win={};for(const f of ['daten.js','geo.js','standorte.js'])vm.runInNewContext(fs.readFileSync(path.join(root,f),'utf8'),{window:win},{filename:f});
  const S=win.STATIONS,G=win.STATION_GEO||{},origin='https://billettschalter.ch/';
  const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const stationName=s=>G[s.id]?.officialName||s.name;
  assert(Array.isArray(S)&&S.length>0);assert.equal(new Set(S.map(s=>s.id)).size,S.length);
- assert(S.every(s=>/^s[0-9]+$/.test(s.id)&&stationName(s)&&s.closure?.label));
+ assert(S.every(s=>/^[se][0-9]+$/.test(s.id)&&stationName(s)&&s.closure?.label));
  const byName=[...S].sort((a,b)=>stationName(a).localeCompare(stationName(b),'de-CH'));
  const groups={};for(const s of byName){const letter=stationName(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'')[0].toUpperCase();(groups[letter]??=[]).push(s);}
  const title='Billettschalter Schweiz: Stationen und Schliessungsdaten A–Z';
@@ -28,7 +28,7 @@ function buildStationFiles(root){
  }).join('\n')+'</tbody></table></section>').join('\n');
  const html='<!doctype html>\n<html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#18343a">'+metadata+'<script type="application/ld+json">'+structured+'</script><link rel="icon" type="image/svg+xml" href="logo.svg"><link rel="stylesheet" href="stil.css?v=20270101-master"></head><body>\n'+
  '<header class="nav"><a class="brand" href="index.html"><img class="ticket-logo" src="logo.svg" alt="" aria-hidden="true"><span>billettschalter<span class="red">.ch</span><small>Ein Schweizer Bahnarchiv</small></span></a><nav aria-label="Hauptnavigation"><a href="index.html#entwicklung">Zeitreise</a><a href="index.html#archiv">Archiv</a><a href="stationen.html" aria-current="page">Stationen A–Z</a><a href="index.html#bilder">Bilder</a><a href="index.html#hintergrund">Über das Projekt</a></nav></header>\n'+
- '<main id="start" class="station-index"><section class="chapter station-index-intro"><p class="eyebrow">STATIONENARCHIV · SCHWEIZ</p><h1>Billettschalter – Stationen A–Z.</h1><p class="lede">Alphabetische Übersicht von '+S.length.toLocaleString('de-CH')+' erfassten Bahnhöfen. Bilder und weitere Informationen finden sich beim jeweiligen Eintrag.</p><p class="scope">Die Liste ist nicht abschliessend.</p><a class="cta" href="index.html#archiv">Interaktives Archiv öffnen</a></section><nav class="station-letters" aria-label="Alphabet">'+links+'</nav><div class="station-letter-grid">'+groupHtml+'</div></main>\n'+
+ '<main id="start" class="station-index"><section class="chapter station-index-intro"><p class="eyebrow">STATIONENARCHIV · SCHWEIZ</p><h1>Billettschalter – Stationen A–Z.</h1><p class="lede">Alphabetische Übersicht von '+S.length.toLocaleString('de-CH')+' erfassten Bahnhöfen und Verkaufsstellen. Bilder und weitere Informationen finden sich beim jeweiligen Eintrag.</p><p class="scope">Die Liste ist nicht abschliessend.</p><a class="cta" href="index.html#archiv">Interaktives Archiv öffnen</a></section><nav class="station-letters" aria-label="Alphabet">'+links+'</nav><div class="station-letter-grid">'+groupHtml+'</div></main>\n'+
  '<footer><b>billettschalter.ch</b><span>Privates Dokumentationsprojekt von Lars Bärtschi</span><a href="index.html#impressum">Impressum &amp; Datenschutz</a><a href="#start">Nach oben ↑</a></footer></body></html>\n';
  const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>'+origin+'</loc></url>\n  <url><loc>'+canonical+'</loc></url>\n</urlset>\n';
  return {[page]:html,'sitemap.xml':sitemap,'robots.txt':'User-agent: *\nAllow: /\nSitemap: '+origin+'sitemap.xml\n',S,G};
