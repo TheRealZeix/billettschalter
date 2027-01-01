@@ -1,4 +1,4 @@
-(()=>{'use strict';const S=window.STATIONS||[],G=window.STATION_GEO||{},P=window.STATION_IMAGES||{},H=window.HISTORIC_IMAGES||[];const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,' '),g=s=>G[s.id]||{},name=s=>g(s).officialName||s.name,stat={recorded:'Geschlossen',planned:'Geplant',unknown:'Status unklar',open:'Offen'},badge=s=>'<span class="badge '+s.status+'">'+stat[s.status]+'</span>',year=s=>s.closure.year,yearOptions=s=>s.closure.precision==='range'?Array.from({length:s.closure.yearEnd-s.closure.yearStart+1},(_,i)=>s.closure.yearStart+i):(year(s)?[year(s)]:[]),sortKey=s=>s.closure.sort||'';let page=0,shown=[],chosen=null,chunk=12;
+(()=>{'use strict';const S=window.STATIONS||[],G=window.STATION_GEO||{},P=window.STATION_IMAGES||{},H=window.HISTORIC_IMAGES||[];const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,' '),g=s=>G[s.id]||{},name=s=>g(s).officialName||s.name,stat={recorded:'Geschlossen',planned:'Schliessung geplant',unknown:'Status unklar',open:'Offen'},badge=s=>'<span class="badge '+s.status+'">'+stat[s.status]+'</span>',year=s=>s.closure.year,yearOptions=s=>s.closure.precision==='range'?Array.from({length:s.closure.yearEnd-s.closure.yearStart+1},(_,i)=>s.closure.yearStart+i):(year(s)?[year(s)]:[]),sortKey=s=>s.closure.sort||'';let page=0,shown=[],chosen=null,chunk=12;
 const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Zurich',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const dp=Object.fromEntries(parts.map(p=>[p.type,p.value]));const today=dp.year+'-'+dp.month+'-'+dp.day;
 // Status aus geprüftem Datenstand.
 const recorded=S.filter(s=>s.status==='recorded'),planned=S.filter(s=>s.status==='planned'),open=S.filter(s=>s.status==='open');const historic=s=>[s.sales.own,s.sales.third,s.sales.self,s.signal].some(d=>d?.year)||s.signalResearch?.history?.length>0;const displayClosure=s=>s.status==='open'?'–':s.status==='planned'?'Bis Ende '+s.closure.year:s.closure.label;const format=n=>n.toLocaleString('de-CH');$('countAll').textContent=format(S.length);$('countRecorded').textContent=format(recorded.length);$('countOpen').textContent=format(open.length);$('countPlanned').textContent=format(planned.length);$('countPhotos').textContent=format(S.filter(s=>P[s.id]?.length).length);
@@ -25,3 +25,62 @@ $('detailBody').innerHTML='<h2>'+esc(name(s))+'</h2>'+badge(s)+(g(s).canton?' ·
 document.addEventListener('click',e=>{const el=e.target.closest('[data-id]');if(el)openDetail(el.dataset.id)});document.addEventListener('keydown',e=>{if(e.target.matches('circle[data-id]')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openDetail(e.target.dataset.id)}});$('closeDetail').onclick=()=>$('detail').close();$('detail').addEventListener('close',()=>chosen?.focus());$('detail').addEventListener('click',e=>{if(e.target===$('detail'))$('detail').close()});$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};$('filters').onsubmit=e=>e.preventDefault();['query','year','canton','status','photo','sort','infra','history'].forEach(id=>$(id).addEventListener(id==='query'?'input':'change',()=>{chartOnly=false;page=0;render()}));$('reset').onclick=()=>{chartOnly=false;HTMLFormElement.prototype.reset.call($('filters'));$('sort').value='name';page=0;render()};
 function card(title,pic,id){return '<article><img loading="lazy" src="'+esc(pic.file)+'" alt="'+esc(pic.caption)+'"><div class="body"><h3>'+esc(title)+'</h3><p>'+esc(pic.caption)+'<br><small>'+imageCredit(pic)+'</small></p>'+(id?'<button data-id="'+id+'">Station anschauen ↗</button>':'')+'</div></article>'}
 const gallery=Object.entries(P).filter(([id,im])=>S.some(s=>s.id===id)&&im.length);$('gallery').innerHTML=H.map(pic=>card(pic.title,pic)).join('')+gallery.filter(([id])=>['s12','s24','s30','s7','s96'].includes(id)).map(([id,im])=>card(name(S.find(x=>x.id===id)),im[0],id)).join('');$('credits').innerHTML=Object.values(P).flat().concat(H).map(im=>'<li>'+esc(im.caption)+' — '+imageCredit(im)+'</li>').join('');$('geoCredit').innerHTML='<p>Standortkoordinaten: <a href="https://data.opentransportdata.swiss/de/dataset/service-point-v2">Open Data-Plattform Mobilität Schweiz / SKI, Service Points V2</a> (30.12.2026). <a href="https://opentransportdata.swiss/de/terms-of-use/">Nutzungsbedingungen</a>. Koordinaten werden bei einer Aktualisierung neu abgeglichen. Einzelergänzung Turbenthal: <a href="https://transport.opendata.ch/v1/locations?query=Turbenthal&amp;type=station">Swiss public transport API (opendata.ch)</a> (30.12.2026).</p><p>Schweizer Landesgrenze: <a href="https://www.swisstopo.admin.ch/de/landschaftsmodell-swissboundaries3d">swisstopo swissBOUNDARIES3D 2020</a>; <a href="https://labs.karavia.ch/swiss-boundaries-geojson/">GeoJSON-Umsetzung</a>, vereinfacht.</p>';$('photoCount').textContent=S.filter(s=>P[s.id]?.length).length+' von '+S.length+' Standorten mit Bildmaterial. Fehlende Aufnahmen werden nach Möglichkeit ergänzt.';$('photoArchive').onclick=e=>{e.preventDefault();chartOnly=false;HTMLFormElement.prototype.reset.call($('filters'));$('photo').value='yes';page=0;render();location.hash='archiv'};render();const requestedId=new URLSearchParams(window.location?.search||'').get('station');const requested=S.find(s=>s.id===requestedId);if(requested){$('query').value=name(requested);page=0;render();openDetail(requested.id)}if(window.innerWidth<650)$('chart').scrollLeft=$('chart').scrollWidth})();
+
+;(()=>{'use strict';
+const box=document.getElementById('map'),minus=document.getElementById('mapZoomOut'),plus=document.getElementById('mapZoomIn'),reset=document.getElementById('mapZoomReset'),level=document.getElementById('mapZoomLevel');
+if(!box||!minus||!plus||!reset||!level)return;
+const W=720,H=460,MAX=12;let z=1,x=0,y=0,svg=null,lastMarkerZoom=0,drag=null,blockClickUntil=0;
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+function draw(){
+ if(!svg)return;
+ x=clamp(x,0,W-W/z);y=clamp(y,0,H-H/z);
+ svg.setAttribute('viewBox',[x,y,W/z,H/z].join(' '));
+ box.classList.toggle('zoomed',z>1.001);
+ minus.disabled=z<=1.001;plus.disabled=z>=MAX-.001;reset.disabled=z<=1.001;
+ if(lastMarkerZoom===z)return;lastMarkerZoom=z;level.textContent=Math.round(z*100)+' %';
+ svg.querySelectorAll('circle[data-id]').forEach(c=>{
+  if(!c.dataset.baseRadius)c.dataset.baseRadius=c.getAttribute('r');
+  const base=Number(c.dataset.baseRadius);
+  c.setAttribute('r',Math.min(base*Math.pow(z,.22),5.5)/z);
+  c.setAttribute('stroke-width',.8/z);
+ });
+}
+function point(clientX,clientY){
+ if(!svg)return [x+W/z/2,y+H/z/2];
+ const m=svg.getScreenCTM();if(!m)return [x+W/z/2,y+H/z/2];
+ const p=new DOMPoint(clientX,clientY).matrixTransform(m.inverse());return [p.x,p.y];
+}
+function setZoom(next,anchor=[x+W/z/2,y+H/z/2]){
+ const old=z;next=clamp(next,1,MAX);
+ x=anchor[0]-(anchor[0]-x)*old/next;y=anchor[1]-(anchor[1]-y)*old/next;
+ z=next;draw();
+}
+function resetMap(){z=1;x=0;y=0;draw()}
+function refresh(){const next=box.querySelector('svg');if(next!==svg){svg=next;lastMarkerZoom=0;draw()}}
+new MutationObserver(refresh).observe(box,{childList:true});refresh();
+plus.addEventListener('click',()=>setZoom(z*1.5));minus.addEventListener('click',()=>setZoom(z/1.5));reset.addEventListener('click',resetMap);
+document.getElementById('reset')?.addEventListener('click',resetMap);
+box.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();setZoom(z*Math.exp(-e.deltaY*.0025),point(e.clientX,e.clientY))},{passive:false});
+box.addEventListener('keydown',e=>{
+ if(e.target!==box)return;
+ if(e.key==='+'||e.key==='='){e.preventDefault();setZoom(z*1.5)}
+ else if(e.key==='-'){e.preventDefault();setZoom(z/1.5)}
+ else if(e.key==='0'||e.key==='Home'){e.preventDefault();resetMap()}
+ else if(z>1&&['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();x+=({'ArrowLeft':-1,'ArrowRight':1}[e.key]||0)*W/z*.15;y+=({'ArrowUp':-1,'ArrowDown':1}[e.key]||0)*H/z*.15;draw()}
+});
+box.addEventListener('pointerdown',e=>{
+ if(z<=1.001||!e.isPrimary||e.button!==0||!svg)return;
+ const m=svg.getScreenCTM();if(!m||!m.a)return;
+ drag={id:e.pointerId,startX:e.clientX,startY:e.clientY,x,y,scale:m.a,moved:false};
+});
+box.addEventListener('pointermove',e=>{
+ if(!drag||e.pointerId!==drag.id)return;
+ const dx=e.clientX-drag.startX,dy=e.clientY-drag.startY;
+ if(!drag.moved&&Math.hypot(dx,dy)<5)return;
+ if(!drag.moved){drag.moved=true;box.setPointerCapture(e.pointerId);box.classList.add('dragging')}
+ e.preventDefault();x=drag.x-dx/drag.scale;y=drag.y-dy/drag.scale;draw();
+});
+function endDrag(e){if(!drag||e.pointerId!==drag.id)return;if(drag.moved){blockClickUntil=Date.now()+350;box.classList.remove('dragging')}drag=null}
+box.addEventListener('pointerup',endDrag);box.addEventListener('pointercancel',endDrag);box.addEventListener('lostpointercapture',endDrag);
+box.addEventListener('click',e=>{if(Date.now()<blockClickUntil){e.stopImmediatePropagation();e.preventDefault()}},true);
+})();
