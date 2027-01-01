@@ -7,7 +7,7 @@ window.STATION_IMAGES = {
     },
     {
       "file": "bilder/wassen-innen.jpg",
-      "caption": "Historischer Bahnraum in Wassen (kein Nachweis eines Billettschalters)",
+      "caption": "Ehemaliges Stationsbüro mit Stellwerk zur Überwachung der Gotthardstrecke und Billettschalter im Hintergrund",
       "credit": "Lars Bärtschi"
     }
   ],
