@@ -1498,6 +1498,11 @@ window.STATION_IMAGES = {
   ],
   "s122": [
     {
+      "caption": "Bahnhofsgebäude, Gleisseite (2014)",
+      "file": "bilder/own-20270102-phone-s122.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
       "file": "bilder/station-s122.jpg",
       "caption": "Bahnhof Bauma – historische Stationsansicht (1994)",
       "credit": "Hans-Rudolf Berner / SBB Historic, F 122 00075 002",
@@ -3271,6 +3276,218 @@ window.STATION_IMAGES = {
     {
       "file": "bilder/own-station-20270102-15.jpg",
       "caption": "Stationsgebäude, Schalterbereich",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8504227": [
+    {
+      "caption": "Bahnhofsgebäude (2021)",
+      "file": "bilder/own-20270102-old-5.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Bahnhofsgebäude, Gleisseite (2021)",
+      "file": "bilder/own-20270102-old-6.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8504235": [
+    {
+      "caption": "Ehemalige Haltestelle (2020)",
+      "file": "bilder/own-20270102-old-7.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8500306": [
+    {
+      "caption": "Ehemaliges Bahnhofsgebäude (2023)",
+      "file": "bilder/own-20270102-old-181.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8500855": [
+    {
+      "caption": "Stationsgebäude vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-55.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Stationsgebäude, Gleisseite vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-58.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8578250": [
+    {
+      "caption": "Haltestelle vor dem Umbau (2021)",
+      "file": "bilder/own-20270102-old-82.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Ehemaliger Schalterbereich (2021)",
+      "file": "bilder/own-20270102-old-83.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8578256": [
+    {
+      "caption": "Haltestelle vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-89.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8510616": [
+    {
+      "caption": "Altmarkt vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-112.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Altmarkt, Perron vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-118.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8592306": [
+    {
+      "caption": "Haltestelle vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-132.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8592304": [
+    {
+      "caption": "Alter Standort Hölstein Süd (2020)",
+      "file": "bilder/own-20270102-old-138.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8592305": [
+    {
+      "caption": "Ehemalige Haltestelle Weidbächli (2020)",
+      "file": "bilder/own-20270102-old-147.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8592307": [
+    {
+      "caption": "Haltestelle vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-151.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8578240": [
+    {
+      "caption": "Haltestelle vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-157.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8578258": [
+    {
+      "caption": "Haltestelle vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-165.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8578241": [
+    {
+      "caption": "Haltestelle vor dem Umbau (2020)",
+      "file": "bilder/own-20270102-old-176.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8572351": [
+    {
+      "caption": "Perron nach dem Umbau (2022)",
+      "file": "bilder/own-20270102-old-107.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8507494": [
+    {
+      "caption": "Bahnhofsgebäude (12.12.2020)",
+      "file": "bilder/own-20270102-more-6.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Gleisseite (12.12.2020)",
+      "file": "bilder/own-20270102-more-12.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Hinweis zum Ende des Personenverkehrshalts (12.12.2020)",
+      "file": "bilder/own-20270102-more-17.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8507496": [
+    {
+      "caption": "Bahnhofsgebäude (12.12.2020)",
+      "file": "bilder/own-20270102-more-22.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Wartebereich und Billettautomat (12.12.2020)",
+      "file": "bilder/own-20270102-more-23.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Hinweis zum Ende des Personenverkehrshalts (12.12.2020)",
+      "file": "bilder/own-20270102-more-28.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8507495": [
+    {
+      "caption": "Bahnhofsgebäude (12.12.2020)",
+      "file": "bilder/own-20270102-more-45.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Gleisseite (12.12.2020)",
+      "file": "bilder/own-20270102-more-53.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Hinweis zum Ende des Personenverkehrshalts (12.12.2020)",
+      "file": "bilder/own-20270102-more-57.jpg",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "caption": "Wartesaal (12.12.2020)",
+      "file": "bilder/own-20270102-more-58.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s2053228419761": [
+    {
+      "caption": "Stationsbüro mit Stellwerk (2013)",
+      "file": "bilder/own-20270102-phone-s2053228419761.jpg",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8500225": [
+    {
+      "file": "bilder/own-20270102-lyss-IA2A2098.jpg",
+      "caption": "Ehemaliges Bahnhofsgebäude, Gleisseite (2018)",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-20270102-lyss-IA2A2101.jpg",
+      "caption": "Ehemaliges Bahnhofsgebäude, Strassenseite (2018)",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s8500224": [
+    {
+      "file": "bilder/own-20270102-lyss-IA2A2200.jpg",
+      "caption": "Ehemaliges Bahnhofsgebäude, Gleisseite (2018)",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-20270102-lyss-IA2A2203.jpg",
+      "caption": "Ehemaliges Bahnhofsgebäude (2018)",
       "credit": "Lars Bärtschi"
     }
   ]
