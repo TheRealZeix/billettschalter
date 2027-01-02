@@ -1498,11 +1498,6 @@ window.STATION_IMAGES = {
   ],
   "s122": [
     {
-      "caption": "Bahnhofsgebäude, Gleisseite (2014)",
-      "file": "bilder/own-20270102-phone-s122.jpg",
-      "credit": "Lars Bärtschi"
-    },
-    {
       "file": "bilder/station-s122.jpg",
       "caption": "Bahnhof Bauma – historische Stationsansicht (1994)",
       "credit": "Hans-Rudolf Berner / SBB Historic, F 122 00075 002",
@@ -3488,6 +3483,13 @@ window.STATION_IMAGES = {
     {
       "file": "bilder/own-20270102-lyss-IA2A2203.jpg",
       "caption": "Ehemaliges Bahnhofsgebäude (2018)",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1491350528311": [
+    {
+      "file": "bilder/own-20270102-phone-baeretswil.jpg",
+      "caption": "Bahnhofsgebäude mit dem für Filmaufnahmen angebrachten Schild «Bauma» (2014)",
       "credit": "Lars Bärtschi"
     }
   ]
