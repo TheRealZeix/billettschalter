@@ -213,6 +213,11 @@ window.STATION_IMAGES = {
   ],
   "s28": [
     {
+      "file": "bilder/station-s28-20270102-5867.jpg",
+      "caption": "Bahnhof St. Gallen Haggen · Stationsgebäude",
+      "credit": "Lars Bärtschi"
+    },
+    {
       "file": "bilder/station-s28.jpg",
       "caption": "Bahnhof St. Gallen Haggen – Stationsansicht",
       "credit": "Georg Russ",
@@ -2496,6 +2501,671 @@ window.STATION_IMAGES = {
       "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Ilanz_Bahnhof.JPG",
       "sourceTitle": "Ilanz Bahnhof.JPG"
+    }
+  ],
+  "s1337790934275": [
+    {
+      "file": "bilder/station-s1337790934275-20270102-5716.jpg",
+      "caption": "Bahnhof Uster · Stationsgebäude bei Nacht",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/station-s1337790934275-20270102-5751.jpg",
+      "caption": "Bahnhof Uster · Perron bei Nacht",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1893713505671": [
+    {
+      "file": "bilder/station-s1893713505671-20270102-5825.jpg",
+      "caption": "Bahnhof Schachen (Herisau) · Stationsgebäude",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/station-s1893713505671-20270102-5812.jpg",
+      "caption": "Bahnhof Schachen (Herisau) · Perron",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1584305933158": [
+    {
+      "file": "bilder/station-s1584305933158-20270102-5878.jpg",
+      "caption": "Bahnhof Wittenbach · Stationsgebäude",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1899941620650": [
+    {
+      "file": "bilder/station-s1899941620650-20270102-5882.jpg",
+      "caption": "Bahnhof Roggwil-Berg · Stationsgebäude",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1120604205326": [
+    {
+      "file": "bilder/station-s1120604205326-20270102-5891.jpg",
+      "caption": "Bahnhof Häggenschwil-Winden · Stationsgebäude",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1271260568063": [
+    {
+      "file": "bilder/station-s1271260568063-20270102-5909.jpg",
+      "caption": "Bahnhof Muolen · Stationsgebäude",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1190078212092": [
+    {
+      "file": "bilder/station-s1190078212092-20270102-5949.jpg",
+      "caption": "Bahnhof Steinebrunn · Stationsgebäude",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1602798328268": [
+    {
+      "file": "bilder/station-s1602798328268-20270102-5955.jpg",
+      "caption": "Bahnhof Neukirch-Egnach · Strassenseite",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/station-s1602798328268-20270102-5959.jpg",
+      "caption": "Bahnhof Neukirch-Egnach · Gleisseite",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1678510303702": [
+    {
+      "file": "bilder/commons-s1678510303702.jpg",
+      "caption": "Aarau · Stationsansicht",
+      "credit": "Alexey M.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aarau-Bahnhof-2.jpg",
+      "sourceTitle": "Aarau-Bahnhof-2.jpg"
+    }
+  ],
+  "s1967545811431": [
+    {
+      "file": "bilder/commons-s1967545811431.jpg",
+      "caption": "Aarau Torfeld · Stationsansicht",
+      "credit": "Georg Gmür",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Aarau_Torfeld_railway_station.jpg",
+      "sourceTitle": "Aarau Torfeld railway station.jpg"
+    }
+  ],
+  "s1877239299106": [
+    {
+      "file": "bilder/commons-s1877239299106.jpg",
+      "caption": "Aarberg · Stationsgebäude",
+      "credit": "Andreas59Mathys",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_Aarberg_2020.jpg",
+      "sourceTitle": "Bahnhof Aarberg 2020.jpg"
+    }
+  ],
+  "s1262910933357": [
+    {
+      "file": "bilder/commons-s1262910933357.jpg",
+      "caption": "Aareschlucht Ost · Stationsansicht",
+      "credit": "ZorkNika",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trainstation_MIB.jpg",
+      "sourceTitle": "Trainstation MIB.jpg"
+    }
+  ],
+  "s1464749881399": [
+    {
+      "file": "bilder/commons-s1464749881399.jpg",
+      "caption": "Aarwangen · Historisches Stationsgebäude",
+      "credit": "Benutzer Monbijouwiki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:ASm03wiki.jpg",
+      "sourceTitle": "ASm03wiki.jpg"
+    }
+  ],
+  "s1838386978997": [
+    {
+      "file": "bilder/commons-s1838386978997.jpg",
+      "caption": "Aathal · Historisches Stationsgebäude",
+      "credit": "Roland zh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aathal-Seegr%C3%A4ben_2011-09-28_12-53-12.jpg",
+      "sourceTitle": "Aathal-Seegräben 2011-09-28 12-53-12.jpg"
+    }
+  ],
+  "s1476767165532": [
+    {
+      "file": "bilder/commons-s1476767165532.jpg",
+      "caption": "Acla da Fontauna · Stationsgebäude",
+      "credit": "Kecko from Rural area, Eastern Switzerland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MGB_-_Station_Acla_da_Fontauna_(32234980645).jpg",
+      "sourceTitle": "MGB - Station Acla da Fontauna (32234980645).jpg"
+    }
+  ],
+  "s1640729556966": [
+    {
+      "file": "bilder/commons-s1640729556966.jpg",
+      "caption": "Aefligen · Stationsgebäude",
+      "credit": "Liny",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Aefligen_railway_station.jpg",
+      "sourceTitle": "Aefligen railway station.jpg"
+    }
+  ],
+  "s1770991574563": [
+    {
+      "file": "bilder/commons-s1770991574563.jpg",
+      "caption": "Affoltern-Weier · Stationsgebäude",
+      "credit": "Lantus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_Affoltern-Weier_BE.jpg",
+      "sourceTitle": "Bahnhof Affoltern-Weier BE.jpg"
+    }
+  ],
+  "s1554639473082": [
+    {
+      "file": "bilder/commons-s1554639473082.jpg",
+      "caption": "Agno · Stationsgebäude",
+      "credit": "Chris j wood",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Agno_railway_station_04.jpg",
+      "sourceTitle": "Agno railway station 04.jpg"
+    }
+  ],
+  "s1824330394087": [
+    {
+      "file": "bilder/commons-s1824330394087.jpg",
+      "caption": "Allaman · Stationsgebäude",
+      "credit": "MHM55",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Allaman-gare-3.jpg",
+      "sourceTitle": "Allaman-gare-3.jpg"
+    }
+  ],
+  "s1242930052609": [
+    {
+      "file": "bilder/commons-s1242930052609.jpg",
+      "caption": "Allières · Stationsgebäude",
+      "credit": "Georg Russ",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Alli%C3%A8res_railway_station.jpg",
+      "sourceTitle": "Allières railway station.jpg"
+    }
+  ],
+  "s1415755748319": [
+    {
+      "file": "bilder/commons-s1415755748319.jpg",
+      "caption": "Alpnach Dorf · Stationsansicht",
+      "credit": "Klaus Hebling",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpnach_Dorf_railway_station.jpg",
+      "sourceTitle": "Alpnach Dorf railway station.jpg"
+    }
+  ],
+  "s1652972167209": [
+    {
+      "file": "bilder/commons-s1652972167209.jpg",
+      "caption": "Alpnachstad · Stationsgebäude",
+      "credit": "Orchid59",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahnhofsgeb%C3%A4ude_Alpnachstad_zb.jpg",
+      "sourceTitle": "Bahnhofsgebäude Alpnachstad zb.jpg"
+    }
+  ],
+  "s1391427091941": [
+    {
+      "file": "bilder/commons-s1391427091941.jpg",
+      "caption": "Altendorf · Stationsgebäude",
+      "credit": "Roland Zumbuehl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:2015-Altendorf-Bahnhof-2.jpg",
+      "sourceTitle": "2015-Altendorf-Bahnhof-2.jpg"
+    }
+  ],
+  "s2057398329437": [
+    {
+      "file": "bilder/commons-s2057398329437.jpg",
+      "caption": "Altmatt · Stationsgebäude",
+      "credit": "Georg Gmür",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Altmatt_railway_station.jpg",
+      "sourceTitle": "Altmatt railway station.jpg"
+    }
+  ],
+  "s1353224066449": [
+    {
+      "file": "bilder/commons-s1353224066449.jpg",
+      "caption": "Ambrì-Piotta · Historisches Stationsgebäude",
+      "credit": "Hans-Rudolf Berner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_122_00030_002_-_Ambri-Piotta_Stationsgebaeude_Bahnseite.jpg",
+      "sourceTitle": "SBB Historic - F 122 00030 002 - Ambri-Piotta Stationsgebaeude Bahnseite.jpg"
+    }
+  ],
+  "s1414543590915": [
+    {
+      "file": "bilder/commons-s1414543590915.jpg",
+      "caption": "Arbon Seemoosriet · Stationsansicht",
+      "credit": "Georg Russ",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Arbon_Seemoosriet_railway_station.jpg",
+      "sourceTitle": "Arbon Seemoosriet railway station.jpg"
+    }
+  ],
+  "s1202600639107": [
+    {
+      "file": "bilder/commons-s1202600639107.jpg",
+      "caption": "Ardez · Stationsgebäude",
+      "credit": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_Ardez_GR.jpg",
+      "sourceTitle": "Bahnhof Ardez GR.jpg"
+    }
+  ],
+  "s1746167491653": [
+    {
+      "file": "bilder/commons-s1746167491653.jpg",
+      "caption": "Ardon · Stationsgebäude",
+      "credit": "the data cyclist",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Ardon_railway_station.jpg",
+      "sourceTitle": "Ardon railway station.jpg"
+    }
+  ],
+  "s1989770217174": [
+    {
+      "file": "bilder/commons-s1989770217174.jpg",
+      "caption": "Arnegg · Stationsgebäude",
+      "credit": "the data cyclist",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Arnegg_railway_station.jpg",
+      "sourceTitle": "Arnegg railway station.jpg"
+    }
+  ],
+  "s1065640593387": [
+    {
+      "file": "bilder/commons-s1065640593387.jpg",
+      "caption": "Assens · Stationsgebäude",
+      "credit": "Abaddon1337",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:LEB-Gare-Assens-20.03.2011.jpg",
+      "sourceTitle": "LEB-Gare-Assens-20.03.2011.jpg"
+    }
+  ],
+  "s1903716271841": [
+    {
+      "file": "bilder/commons-s1903716271841.jpg",
+      "caption": "Attiswil · Stationsansicht",
+      "credit": "Gestumblindi",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Attiswil1.jpg",
+      "sourceTitle": "Attiswil1.jpg"
+    }
+  ],
+  "s1057403231562": [
+    {
+      "file": "bilder/commons-s1057403231562.jpg",
+      "caption": "Auvernier · Stationsgebäude",
+      "credit": "Martin Rechsteiner",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Auvernier_railway_station.jpg",
+      "sourceTitle": "Auvernier railway station.jpg"
+    }
+  ],
+  "s1202176489560": [
+    {
+      "file": "bilder/commons-s1202176489560.jpg",
+      "caption": "Baar Lindenpark · Stationsansicht",
+      "credit": "Yvonne Voss",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Baar_Lindenpark_railway_station.jpg",
+      "sourceTitle": "Baar Lindenpark railway station.jpg"
+    }
+  ],
+  "s1742985797768": [
+    {
+      "file": "bilder/commons-s1742985797768.jpg",
+      "caption": "Baar Neufeld · Stationsansicht",
+      "credit": "Yvonne Voss",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Baar_Neufeld_railway_station.jpg",
+      "sourceTitle": "Baar Neufeld railway station.jpg"
+    }
+  ],
+  "s1217713340264": [
+    {
+      "file": "bilder/commons-s1217713340264.jpg",
+      "caption": "Balerna · Historisches Stationsgebäude",
+      "credit": "Hans-Rudolf Berner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_122_00061_003_-_Balerna_Stationsgebaeude_Bahnseite.jpg",
+      "sourceTitle": "SBB Historic - F 122 00061 003 - Balerna Stationsgebaeude Bahnseite.jpg"
+    }
+  ],
+  "s1581136990986": [
+    {
+      "file": "bilder/commons-s1581136990986.jpg",
+      "caption": "Ballens · Stationsansicht",
+      "credit": "NAC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ballens_160309.jpg",
+      "sourceTitle": "Ballens 160309.jpg"
+    }
+  ],
+  "s1797491797093": [
+    {
+      "file": "bilder/commons-s1797491797093.jpg",
+      "caption": "Balsthal · Stationsgebäude",
+      "credit": "NAC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Balsthal_110507.jpg",
+      "sourceTitle": "Balsthal 110507.jpg"
+    }
+  ],
+  "s1899026688331": [
+    {
+      "file": "bilder/commons-s1899026688331.jpg",
+      "caption": "Bannwil · Historisches Stationsgebäude",
+      "credit": "Benutzer Monbijouwiki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:ASm01wiki.jpg",
+      "sourceTitle": "ASm01wiki.jpg"
+    }
+  ],
+  "s1934243909220": [
+    {
+      "file": "bilder/commons-s1934243909220.jpg",
+      "caption": "Bargen BE · Stationsansicht",
+      "credit": "Peter Guggisberg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bargen_railway_station.jpg",
+      "sourceTitle": "Bargen railway station.jpg"
+    }
+  ],
+  "s1446443528502": [
+    {
+      "file": "bilder/commons-s1446443528502.jpg",
+      "caption": "Bassecourt · Stationsgebäude",
+      "credit": "the data cyclist",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bassecourt_railway_station.jpg",
+      "sourceTitle": "Bassecourt railway station.jpg"
+    }
+  ],
+  "s1671606335647": [
+    {
+      "file": "bilder/commons-s1671606335647.jpg",
+      "caption": "Baulmes · Stationsgebäude",
+      "credit": "Dietrich Michael Weidmann",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2014-05-20-Yverdon_(Foto_Dietrich_Michael_Weidmann)_121.JPG",
+      "sourceTitle": "2014-05-20-Yverdon (Foto Dietrich Michael Weidmann) 121.JPG"
+    }
+  ],
+  "s1713362660740": [
+    {
+      "file": "bilder/commons-s1713362660740.jpg",
+      "caption": "Bavois · Stationsansicht",
+      "credit": "Abaddon1337",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gare_de_Bavois_Voie_1_27.05.2012.jpg",
+      "sourceTitle": "Gare de Bavois Voie 1 27.05.2012.jpg"
+    }
+  ],
+  "s1326797030431": [
+    {
+      "file": "bilder/commons-s1326797030431.jpg",
+      "caption": "Bazenheid · Stationsansicht",
+      "credit": "1-Byte",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_Bazenheid_W.jpg",
+      "sourceTitle": "Bahnhof Bazenheid W.jpg"
+    }
+  ],
+  "s2040070487836": [
+    {
+      "file": "bilder/commons-s2040070487836.jpg",
+      "caption": "Bel-Air LEB · Stationsansicht",
+      "credit": "Abaddon1337",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:LEB-Halte-Bel-Air-03.04.2011-vue-face.jpg",
+      "sourceTitle": "LEB-Halte-Bel-Air-03.04.2011-vue-face.jpg"
+    }
+  ],
+  "s1965316259588": [
+    {
+      "file": "bilder/commons-s1965316259588.jpg",
+      "caption": "Belfaux CFF · Stationsansicht",
+      "credit": "Peter Guggisberg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Belfaux_CFF_railway_station.jpg",
+      "sourceTitle": "Belfaux CFF railway station.jpg"
+    }
+  ],
+  "s1286130502557": [
+    {
+      "file": "bilder/commons-s1286130502557.jpg",
+      "caption": "Belfaux-Village · Stationsansicht",
+      "credit": "Roland Zumbuehl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2019-Belfaux-FR-Gare-tpf.jpg",
+      "sourceTitle": "2019-Belfaux-FR-Gare-tpf.jpg"
+    }
+  ],
+  "s1880396977777": [
+    {
+      "file": "bilder/commons-s1880396977777.jpg",
+      "caption": "Bellach · Stationsansicht",
+      "credit": "Martin Rechsteiner",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bellach_railway_station.jpg",
+      "sourceTitle": "Bellach railway station.jpg"
+    }
+  ],
+  "s1853610752349": [
+    {
+      "file": "bilder/commons-s1853610752349.jpg",
+      "caption": "Belmont-sur-Montreux · Stationsansicht",
+      "credit": "Georg Gmür",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Belmont-sur-Montreux_railway_station.jpg",
+      "sourceTitle": "Belmont-sur-Montreux railway station.jpg"
+    }
+  ],
+  "s1509577095130": [
+    {
+      "file": "bilder/commons-s1509577095130.jpg",
+      "caption": "Belp · Stationsansicht",
+      "credit": "NAC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Belp_201016.jpg",
+      "sourceTitle": "Belp 201016.jpg"
+    }
+  ],
+  "s1642396162794": [
+    {
+      "file": "bilder/commons-s1642396162794.jpg",
+      "caption": "Belp Steinbach · Stationsansicht",
+      "credit": "NAC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:8_Belp_Steinbach_120818.jpg",
+      "sourceTitle": "8 Belp Steinbach 120818.jpg"
+    }
+  ],
+  "s2032716817056": [
+    {
+      "file": "bilder/commons-s2032716817056.jpg",
+      "caption": "Benken SG · Stationsansicht",
+      "credit": "Georg Gmür",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Benken_railway_station.jpg",
+      "sourceTitle": "Benken railway station.jpg"
+    }
+  ],
+  "s1247767139306": [
+    {
+      "file": "bilder/commons-s1247767139306.jpg",
+      "caption": "Benzenschwil · Stationsansicht",
+      "credit": "NAC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:6_Benzenschwil_120415.jpg",
+      "sourceTitle": "6 Benzenschwil 120415.jpg"
+    }
+  ],
+  "s1523798034949": [
+    {
+      "file": "bilder/commons-s1523798034949.jpg",
+      "caption": "Bercher · Stationsgebäude",
+      "credit": "Abaddon1337",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:LEB-Gare-Bercher-20.03.2011.jpg",
+      "sourceTitle": "LEB-Gare-Bercher-20.03.2011.jpg"
+    }
+  ],
+  "s1576435059139": [
+    {
+      "file": "bilder/commons-s1576435059139.jpg",
+      "caption": "Berg · Stationsgebäude",
+      "credit": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_Berg_an_der_Linie_Weinfelden_-_Konstanz.jpg",
+      "sourceTitle": "Bahnhof Berg an der Linie Weinfelden - Konstanz.jpg"
+    }
+  ],
+  "s1653195509665": [
+    {
+      "file": "bilder/commons-s1653195509665.jpg",
+      "caption": "Beringerfeld · Stationsansicht",
+      "credit": "Georg Russ",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Beringerfeld_railway_station.jpg",
+      "sourceTitle": "Beringerfeld railway station.jpg"
+    }
+  ],
+  "s1621411624568": [
+    {
+      "file": "bilder/commons-s1621411624568.jpg",
+      "caption": "Berlingen · Stationsgebäude",
+      "credit": "Pingelig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BerlingenBahnhof.jpg",
+      "sourceTitle": "BerlingenBahnhof.jpg"
+    }
+  ],
+  "s1349782483814": [
+    {
+      "file": "bilder/commons-s1349782483814.jpg",
+      "caption": "Bern Brünnen Westside · Stationsansicht",
+      "credit": "NAC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bern_Bruennen_Westside_021116.jpg",
+      "sourceTitle": "Bern Bruennen Westside 021116.jpg"
+    }
+  ],
+  "s1859732498282": [
+    {
+      "file": "bilder/commons-s1859732498282.jpg",
+      "caption": "Bern Bümpliz Süd · Stationsansicht",
+      "credit": "Georg Gmür",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bern_B%C3%BCmpliz_S%C3%BCd_railway_station.jpg",
+      "sourceTitle": "Bern Bümpliz Süd railway station.jpg"
+    }
+  ],
+  "s2030307947938": [
+    {
+      "file": "bilder/commons-s2030307947938.jpg",
+      "caption": "Bern Felsenau · Stationsansicht",
+      "credit": "Georg Gmür",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bern_Felsenau_railway_station.jpg",
+      "sourceTitle": "Bern Felsenau railway station.jpg"
+    }
+  ],
+  "s1179364364901": [
+    {
+      "file": "bilder/commons-s1179364364901.jpg",
+      "caption": "Bern Riedbach · Stationsansicht",
+      "credit": "NAC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Riedbach_261216_2.jpg",
+      "sourceTitle": "Riedbach 261216 2.jpg"
+    }
+  ],
+  "s1887897767728": [
+    {
+      "file": "bilder/commons-s1887897767728.jpg",
+      "caption": "Bern Tiefenau · Stationsansicht",
+      "credit": "chrisaliv",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20180324_Tiefenau_Bhf-16.tif",
+      "sourceTitle": "20180324 Tiefenau Bhf-16.tif"
+    }
+  ],
+  "s1274692162612": [
+    {
+      "file": "bilder/commons-s1274692162612.jpg",
+      "caption": "Bern Wankdorf · Stationsansicht",
+      "credit": "Robert Illes",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bern_Wankdorf_Bahnhof.jpg",
+      "sourceTitle": "Bern Wankdorf Bahnhof.jpg"
     }
   ]
 };
