@@ -3269,8 +3269,8 @@ window.STATION_IMAGES = {
       "credit": "Lars Bärtschi"
     },
     {
-      "file": "bilder/own-station-20270102-15.jpg",
-      "caption": "Stationsgebäude, Schalterbereich",
+      "file": "bilder/own-erlenbach-simmental-schalterhalle.jpg",
+      "caption": "Ehemalige Schalterhalle. Ein bemaltes Brett verschliesst die ehemalige Schalteröffnung zum Stationsbüro.",
       "credit": "Lars Bärtschi"
     }
   ],
