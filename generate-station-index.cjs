@@ -22,7 +22,7 @@ function buildStationFiles(root){
  const name=stationName(s),g=G[s.id]||{};
  const place=g.canton||(s.row===124?'Frankreich':'');
  const alias=name!==s.name?s.name:'';
- const date=s.status==='planned'?'Bis Ende '+s.closure.year:s.status==='open'?'–':s.closure.label; const status=s.status==='open'?'Offen':s.status==='planned'?'Geplant':'Geschlossen';
+ const date=s.status==='planned'?'Bis Ende '+s.closure.year:s.status==='open'?'–':s.closure.label; const status=s.status==='open'?'Offen':s.status==='planned'?'Schliessung geplant':'Geschlossen';
  const sub=[place,alias].filter(Boolean).join(' · ');
  return '<tr id="station-'+s.id+'"><td><a href="index.html?station='+encodeURIComponent(s.id)+'#archiv">'+esc(name)+'</a>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</td><td><span class="badge '+s.status+'">'+status+'</span></td><td>'+esc(date)+'</td><td>'+(s.signal.precision!=='unknown'?esc(s.signal.label):'–')+'</td></tr>';
  }).join('\n')+'</tbody></table></section>').join('\n');

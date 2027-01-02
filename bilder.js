@@ -1423,6 +1423,16 @@ window.STATION_IMAGES = {
   ],
   "s86": [
     {
+      "file": "bilder/own-station-20270102-198.jpg",
+      "caption": "Bahnhofsgebäude (2020)",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-199.jpg",
+      "caption": "Stationsplatz (2020)",
+      "credit": "Lars Bärtschi"
+    },
+    {
       "file": "bilder/station-s86.jpg",
       "caption": "Bahnhof Horn – historische Stationsansicht (2002)",
       "credit": "Hans-Rudolf Berner / SBB Historic, F 122 00503 005",
@@ -1548,12 +1558,14 @@ window.STATION_IMAGES = {
   ],
   "s133": [
     {
-      "file": "bilder/station-s133.jpg",
-      "caption": "Bahnhof Altnau – Stationsansicht (2012)",
-      "credit": "JoachimKohler-HB",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_Altnau_(im_Jahre_2012).jpg"
+      "file": "bilder/own-station-20270102-183.jpg",
+      "caption": "Bahnhofsgebäude, Gleisseite",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-182.jpg",
+      "caption": "Bahnhofsgebäude, Strassenseite",
+      "credit": "Lars Bärtschi"
     }
   ],
   "s146": [
@@ -3166,6 +3178,100 @@ window.STATION_IMAGES = {
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bern_Wankdorf_Bahnhof.jpg",
       "sourceTitle": "Bern Wankdorf Bahnhof.jpg"
+    }
+  ],
+  "s1776444041630": [
+    {
+      "file": "bilder/own-station-20270102-190.jpg",
+      "caption": "Bahnhofsgebäude, Gleisseite",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-184.jpg",
+      "caption": "Bahnhofsgebäude, Strassenseite",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-186.jpg",
+      "caption": "Historisches Bruchsal-Stellwerk",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-187.jpg",
+      "caption": "Stellwerkdetail",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-185.jpg",
+      "caption": "Historische Bedienelemente",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s2099235959912": [
+    {
+      "file": "bilder/own-station-20270102-192.jpg",
+      "caption": "Bahnhofsgebäude",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-191.jpg",
+      "caption": "Bahnhofsgebäude, Gleisseite",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1776046840357": [
+    {
+      "file": "bilder/own-station-20270102-193.jpg",
+      "caption": "Bahnhofsgebäude",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-194.jpg",
+      "caption": "Bahnhofsgebäude, Gleisseite",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1766778081986": [
+    {
+      "file": "bilder/own-station-20270102-195.jpg",
+      "caption": "Bahnhofsgebäude während des Umbaus",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-196.jpg",
+      "caption": "SBB-Reisezentrum, Eingangsbereich",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1609157032905": [
+    {
+      "file": "bilder/own-station-20270102-197.jpg",
+      "caption": "Ehemaliges Bahnhofsgebäude",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1572247148420": [
+    {
+      "file": "bilder/own-station-20270102-10.jpg",
+      "caption": "Bahnhofsgebäude, Gleisseite",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-9.jpg",
+      "caption": "Bahnhofsgebäude",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1473942149786": [
+    {
+      "file": "bilder/own-station-20270102-13.jpg",
+      "caption": "Bahnhofsgebäude",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-station-20270102-15.jpg",
+      "caption": "Stationsgebäude, Schalterbereich",
+      "credit": "Lars Bärtschi"
     }
   ]
 };
