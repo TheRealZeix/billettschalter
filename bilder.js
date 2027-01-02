@@ -3450,7 +3450,7 @@ window.STATION_IMAGES = {
       "credit": "Lars Bärtschi"
     },
     {
-      "caption": "Wartesaal (12.12.2020)",
+      "caption": "Wartesaal und ehemalige Schalterhalle. Die Holzabdeckung markiert den früheren Billettschalter zum Stationsbüro. (12.12.2020)",
       "file": "bilder/own-20270102-more-58.jpg",
       "credit": "Lars Bärtschi"
     }
