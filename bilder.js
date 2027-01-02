@@ -2511,7 +2511,7 @@ window.STATION_IMAGES = {
     },
     {
       "file": "bilder/station-s1337790934275-20270102-5751.jpg",
-      "caption": "Bahnhof Uster · Perron bei Nacht",
+      "caption": "Bahnhof Uster · Gleisseite mit Stellwerkkabine",
       "credit": "Lars Bärtschi"
     }
   ],
