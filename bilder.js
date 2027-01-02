@@ -3492,6 +3492,40 @@ window.STATION_IMAGES = {
       "caption": "Bahnhofsgebäude mit dem für Filmaufnahmen angebrachten Schild «Bauma» (2014)",
       "credit": "Lars Bärtschi"
     }
+  ],
+
+  "s1639583134839": [
+    {
+      "file": "bilder/own-cinuos-chel-brail-2020-1.jpg",
+      "caption": "Bahnhofsgebäude mit RhB-Zug (vor dem Umbau, 2020)",
+      "credit": "Lars Bärtschi"
+    },
+    {
+      "file": "bilder/own-cinuos-chel-brail-2020-2.jpg",
+      "caption": "Bahnhofsareal (vor dem Umbau, 2020)",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1832926072008": [
+    {
+      "file": "bilder/own-uetliberg-2022.jpg",
+      "caption": "Bahnhofsgebäude und Zug",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1695480392469": [
+    {
+      "file": "bilder/own-sommerau-2018.jpg",
+      "caption": "Bahnhofsgebäude",
+      "credit": "Lars Bärtschi"
+    }
+  ],
+  "s1524035026068": [
+    {
+      "file": "bilder/own-ermensee-2020.jpg",
+      "caption": "Ehemaliges Stationsgebäude und Haltestelle",
+      "credit": "Lars Bärtschi"
+    }
   ]
 };
 window.HISTORIC_IMAGES = [
